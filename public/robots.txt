@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /free-strategy-call
+
+Sitemap: https://serenitysolutionsplus.com/sitemap.xml
