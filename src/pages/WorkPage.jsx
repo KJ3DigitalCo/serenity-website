@@ -1,3 +1,4 @@
+import { url } from '../lib/url.js'
 import Seo from '../components/Seo.jsx'
 import Reveal from '../components/Reveal.jsx'
 import MagneticButton from '../components/MagneticButton.jsx'
@@ -113,12 +114,12 @@ export default function WorkPage() {
             </p>
             <div className="mt-2 flex flex-col items-center gap-3 sm:flex-row">
               <MagneticButton
-                href="/#contact"
+                href={url('/#contact')}
                 className="rounded-full bg-marigold px-8 py-3.5 font-sans text-sm font-semibold text-ink hover:bg-marigold-deep"
               >
                 Get a Free Quote
               </MagneticButton>
-              <a href="/creatives" className="font-sans text-sm font-semibold text-paper/80 underline-offset-4 hover:text-paper hover:underline">
+              <a href={url('/creatives')} className="font-sans text-sm font-semibold text-paper/80 underline-offset-4 hover:text-paper hover:underline">
                 See our social media posts &rarr;
               </a>
             </div>

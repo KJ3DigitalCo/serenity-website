@@ -1,3 +1,4 @@
+import { url } from '../lib/url.js'
 // Generated from the client Creatives folders: 5 hand-picked posts per client.
 export const CREATIVE_CLIENTS = [
   {
@@ -140,7 +141,7 @@ export const WEBSITE_PROJECTS = [
     tag: 'Trading education · Online & live classes',
     url: 'https://founderalexanderuy.com/webinar/',
     domain: 'founderalexanderuy.com',
-    image: '/portfolio/sites/tradenexx.webp',
+    image: url('/portfolio/sites/tradenexx.webp'),
     need: 'Two paid event pages, an online webinar and a live training, where people register and pay in one go.',
     built: [
       'Online webinar landing page',
@@ -155,7 +156,7 @@ export const WEBSITE_PROJECTS = [
     tag: 'Life & wealth coaching team · Philippines',
     url: 'https://paragoncentral.org',
     domain: 'paragoncentral.org',
-    image: '/portfolio/sites/paragon-central.webp',
+    image: url('/portfolio/sites/paragon-central.webp'),
     need: 'A full company website, plus separate pages for their two goals: booking client consultations and recruiting new coaches.',
     built: [
       'Full website: Home, About, Services, Careers, Contact',
@@ -169,7 +170,7 @@ export const WEBSITE_PROJECTS = [
     tag: 'Digital trading education · Bulacan',
     url: 'https://join8conacademy.com',
     domain: 'join8conacademy.com',
-    image: '/portfolio/sites/8con-academy.webp',
+    image: url('/portfolio/sites/8con-academy.webp'),
     need: 'One page that turns Facebook ad clicks into sign-ups for their free onsite trading workshop.',
     built: [
       'Workshop landing page built for ad traffic',

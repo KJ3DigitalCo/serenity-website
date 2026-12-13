@@ -1,3 +1,4 @@
+import { url } from '../lib/url.js'
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import Seo from '../components/Seo.jsx'
@@ -81,7 +82,7 @@ export default function ServicesPage() {
               no jargon.
             </p>
             <MagneticButton
-              href="/#contact"
+              href={url('/#contact')}
               className="mt-2 rounded-full bg-marigold px-8 py-3.5 font-sans text-sm font-semibold text-ink hover:bg-marigold-deep"
             >
               Get a Free Quote

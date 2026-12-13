@@ -1,7 +1,8 @@
+import { url } from '../lib/url.js'
 const LINKS = [
-  { href: '/#services', label: 'Services' },
-  { href: '/#process', label: 'How We Work' },
-  { href: '/#contact', label: 'Contact' },
+  { href: url('/#services'), label: 'Services' },
+  { href: url('/#process'), label: 'How We Work' },
+  { href: url('/#contact'), label: 'Contact' },
 ]
 
 export default function Footer() {
@@ -11,8 +12,8 @@ export default function Footer() {
     <footer className="bg-pine-deep py-14">
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-6 sm:flex-row sm:justify-between">
         <div className="max-w-xs">
-          <a href="/" aria-label="Serenity Solutions Plus home">
-            <img src="/serenity-logo.webp" alt="Serenity Solutions Plus" className="h-14 w-auto" />
+          <a href={url('/')} aria-label="Serenity Solutions Plus home">
+            <img src={url('/serenity-logo.webp')} alt="Serenity Solutions Plus" className="h-14 w-auto" />
           </a>
           <p className="mt-3 font-sans text-sm leading-relaxed text-paper/60">
             Digital marketing for local and small businesses across the Philippines.
@@ -37,7 +38,7 @@ export default function Footer() {
           © {year} Serenity Solutions Plus All rights reserved.
         </p>
         <a
-          href="/privacy-policy"
+          href={url('/privacy-policy')}
           className="font-sans text-xs text-paper/50 transition-colors duration-200 hover:text-paper/80"
         >
           Privacy Policy

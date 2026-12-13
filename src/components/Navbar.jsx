@@ -1,12 +1,13 @@
+import { url } from '../lib/url.js'
 import { useEffect, useState } from 'react'
 import MagneticButton from './MagneticButton.jsx'
 
 const LINKS = [
-  { href: '/#services', label: 'Services' },
-  { href: '/#pricing', label: 'Pricing' },
-  { href: '/creatives', label: 'Our Work' },
-  { href: '/#process', label: 'How We Work' },
-  { href: '/#contact', label: 'Contact' },
+  { href: url('/#services'), label: 'Services' },
+  { href: url('/#pricing'), label: 'Pricing' },
+  { href: url('/creatives'), label: 'Our Work' },
+  { href: url('/#process'), label: 'How We Work' },
+  { href: url('/#contact'), label: 'Contact' },
 ]
 
 export default function Navbar() {
@@ -39,11 +40,11 @@ export default function Navbar() {
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <a
-          href="/"
+          href={url('/')}
           aria-label="Serenity Solutions Plus home"
           className="flex items-center"
         >
-          <img src="/serenity-logo.webp" alt="Serenity Solutions Plus" className="h-9 w-auto" />
+          <img src={url('/serenity-logo.webp')} alt="Serenity Solutions Plus" className="h-9 w-auto" />
         </a>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
@@ -61,7 +62,7 @@ export default function Navbar() {
         </nav>
 
         <MagneticButton
-          href="/#contact"
+          href={url('/#contact')}
           className={`hidden rounded-full px-5 py-2.5 font-sans text-sm font-semibold transition-colors duration-300 md:inline-block ${
             solid ? 'bg-marigold text-ink hover:bg-marigold-deep' : 'bg-marigold text-ink hover:bg-marigold-deep'
           }`}
@@ -114,7 +115,7 @@ export default function Navbar() {
             </a>
           ))}
           <MagneticButton
-            href="/#contact"
+            href={url('/#contact')}
             onClick={() => setMenuOpen(false)}
             className="mt-2 rounded-full bg-marigold px-5 py-3 text-center font-sans text-sm font-semibold text-ink"
           >

@@ -1,3 +1,4 @@
+import { url } from '../lib/url.js'
 import { useState } from 'react'
 import Reveal from './Reveal.jsx'
 import MagneticButton from './MagneticButton.jsx'
@@ -17,7 +18,7 @@ function ServiceRow({ service, index }) {
 
   return (
     <a
-      href={`/services#${service.slug}`}
+      href={url(`/services#${service.slug}`)}
       className="group relative flex flex-col gap-3 border-b border-paper/10 py-7 sm:flex-row sm:items-center sm:justify-between sm:gap-6"
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
@@ -83,7 +84,7 @@ export default function Services() {
             </h2>
           </div>
           <MagneticButton
-            href="/services"
+            href={url('/services')}
             className="inline-flex w-fit items-center rounded-full border border-paper/30 px-5 py-2.5 font-sans text-sm font-semibold text-paper hover:border-marigold hover:bg-marigold hover:text-ink"
           >
             All services

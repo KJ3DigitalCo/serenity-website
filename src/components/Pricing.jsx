@@ -1,3 +1,4 @@
+import { url } from '../lib/url.js'
 import { useState } from 'react'
 import Reveal from './Reveal.jsx'
 import MagneticButton from './MagneticButton.jsx'
@@ -312,7 +313,7 @@ export default function Pricing() {
               Get a Free Quote
             </MagneticButton>
             <MagneticButton
-              href="/services"
+              href={url('/services')}
               className="rounded-full border border-line px-8 py-3.5 font-sans text-sm font-semibold text-ink hover:border-pine hover:bg-pine hover:text-paper"
             >
               View Services

@@ -13,9 +13,9 @@ for (const route of [...ROUTES, '404']) {
 writeFileSync(
   'dist/get-a-quote.html',
   `<!doctype html><meta charset="utf-8"><title>Redirecting…</title>
-<link rel="canonical" href="https://kj3digitalco.com/free-strategy-call">
+<link rel="canonical" href="https://serenitysolutionsplus.com/free-strategy-call">
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=/free-strategy-call">
-<script>location.replace('/free-strategy-call' + location.search + location.hash)</script>
-<a href="/free-strategy-call">Continue</a>`,
+<meta http-equiv="refresh" content="0; url=free-strategy-call">
+<script>location.replace('free-strategy-call' + location.search + location.hash)</script>
+<a href="free-strategy-call">Continue</a>`,
 )
