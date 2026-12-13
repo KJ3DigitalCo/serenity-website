@@ -2,7 +2,7 @@ import Reveal from './Reveal.jsx'
 import MagneticButton from './MagneticButton.jsx'
 import useLeadForm, { SERVICE_OPTIONS } from '../hooks/useLeadForm.js'
 
-const CONTACT_EMAIL = 'kj3digitalco@gmail.com'
+const CONTACT_EMAIL = 'hello@serenitysolutionsplus.com'
 const CONTACT_PHONE = '0917 506 0103'
 
 export default function Contact() {
@@ -52,7 +52,19 @@ export default function Contact() {
                 Thanks for reaching out — we'll reply with a free, no-pressure quote within one
                 business day.
               </p>
+              <p className="mt-1 font-sans text-sm leading-relaxed text-ink-muted">
+                Want a faster reply? Message us on Facebook and we'll get back to you sooner.
+              </p>
               <div className="mt-6 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
+                <MagneticButton
+                  as="a"
+                  href="https://www.facebook.com/serenitysolutionsplus"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full bg-marigold px-6 py-2.5 font-sans text-sm font-semibold text-ink hover:bg-marigold-deep"
+                >
+                  Message us on Facebook
+                </MagneticButton>
                 <MagneticButton
                   as="button"
                   type="button"

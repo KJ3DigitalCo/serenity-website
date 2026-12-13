@@ -5,6 +5,12 @@ const LINKS = [
   { href: url('/#contact'), label: 'Contact' },
 ]
 
+const SOCIALS = [
+  { label: 'Facebook', href: 'https://www.facebook.com/serenitysolutionsplus' },
+  { label: 'Instagram', href: 'https://www.instagram.com/serenitysolutionsplus' },
+  { label: 'TikTok', href: 'https://www.tiktok.com/@serenitysolutionsplus' },
+]
+
 export default function Footer() {
   const year = new Date().getFullYear()
 
@@ -31,6 +37,20 @@ export default function Footer() {
             </a>
           ))}
         </nav>
+
+        <div className="flex gap-4">
+          {SOCIALS.map((social) => (
+            <a
+              key={social.label}
+              href={social.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-sans text-sm text-paper/70 transition-colors duration-200 hover:text-paper"
+            >
+              {social.label}
+            </a>
+          ))}
+        </div>
       </div>
 
       <div className="mx-auto mt-10 flex max-w-6xl flex-col gap-3 border-t border-paper/10 px-6 pt-6 sm:flex-row sm:items-center sm:justify-between">

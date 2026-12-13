@@ -1,7 +1,7 @@
 import Seo from '../components/Seo.jsx'
 import Reveal from '../components/Reveal.jsx'
 
-const CONTACT_EMAIL = 'kj3digitalco@gmail.com'
+const CONTACT_EMAIL = 'hello@serenitysolutionsplus.com'
 const CONTACT_PHONE = '0917 506 0103'
 const LAST_UPDATED = 'July 20, 2026'
 
